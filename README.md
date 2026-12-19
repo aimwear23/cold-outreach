@@ -20,6 +20,12 @@ Claude reads `SKILL.md` first and opens only the reference file a task needs.
 
 ## Install
 
+**Any agent (skills CLI, listed on [skills.sh](https://skills.sh)):**
+
+```bash
+npx skills add aimwear23/cold-outreach
+```
+
 **Claude apps (claude.ai / desktop):** download the `cold-outreach.skill` file from Releases (or zip the `cold-outreach` folder), then add it under Settings → Capabilities → Skills.
 
 **Claude Code:** copy the folder into `~/.claude/skills/` (personal) or `.claude/skills/` in a project:
